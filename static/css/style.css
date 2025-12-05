@@ -1,10 +1,414 @@
-body {
-  background-color: #111;
-  color: #0ff;
-  font-family: Aria, sans-serif;
-  text-align: center;
+/*=========================
+  ONI-WEB - Style Base
+  Author: Jadson Silva
+  Description: Estilos globais limpos e modernos
+==========================*/
+
+/* Paleta de cores baseada no Universo Halo */
+:root {
+  --halo-green: #1a3c1a; /* Verde militar do Master Chief */
+  --halo-gold: #c8aa6e; /* Dourado Forerunner */
+  --halo-blue: #0a3c5c; /* Azul UNSC*/
+  --halo-blue-light: #4d8ba8; /* Azul claro para detalhes*/
+  --halo-red: #8b1a1a; /* Vermelho Covenant*/
+  --halo-gray-dark: #222222; /* Cinza escuro para fundos*/
+  --halo-gray: #444444; /* Cinza médio*/
+  --halo-gray-light: #cccccc; /* Cinza claro para textos*/
+  --halo-white: #f0f0f0; /* Branco para destaques */
+
+  /* Esfeitos especiais */
+  --energy-glow: rgba(0, 255, 255, 0.7);
+  --shield-glow: rgba(0, 200, 255, 0.4);
 }
 
-h1 {
-  color: #09f;
+/* Reset Básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Corpo da página */
+body {
+  background-color: var(--halo-gray-dark);
+  color: var(--halo-gray-light);
+  background-image: radial-gradient(
+      circle at 10% 20%,
+      rgba(26, 60, 26, 0.1) 0%,
+      transparent 20%
+    ),
+    radial-gradient(
+      circle at 90% 80%,
+      rgba(10, 60, 92, 0.1) 0%,
+      transparent 20%
+    );
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+/* Container principal com efeito de interface tecnológica */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header com logo e navegação */
+header {
+  background-color: rgba(0, 0, 0, 0.8);
+  padding: 20px 0;
+  border-bottom: 2px solid var(--halo-green);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-icon {
+  color: var(--halo-green);
+  font-size: 2.5rem;
+  text-shadow: 0 0 10px var(--energy-glow);
+}
+
+.logo-text {
+  font-size: 1.8rem;
+  font-weight: 700;
+  background: linear-gradient(
+    to right,
+    var(--halo-green),
+    var(--halo-blue-light)
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  letter-spacing: 2px;
+}
+
+/* Navegação estilo Halo */
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.nav-link {
+  color: var(--halo-gray-light);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 10px 15px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  position: relative;
+  letter-spacing: 1px;
+}
+
+.nav-link:hover {
+  color: var(--halo-white);
+  background-color: rgba(26, 60, 26, 0.3);
+  text-shadow: 0 0 8px var(--energy-glow);
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: var(--halo-gold);
+  left: 50%;
+  bottom: 0;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+  left: 0;
+}
+
+/* Hero Section */
+.hero {
+  padding: 100px 0;
+  background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.9)),
+    url("https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80");
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  border-bottom: 1px solid var(--halo-blue);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(
+    circle at 50% 50%,
+    transparent 30%,
+    rgba(26, 60, 26, 0.2) 70%
+  );
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  color: var(--halo-white);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-shadow: 0 0 15px rgba(0, 255, 255, 0.7);
+  position: relative;
+  z-index: 2;
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  max-width: 800px;
+  margin: 0 auto 40px;
+  color: var(--halo-gray-light);
+  position: relative;
+  z-index: 2;
+}
+
+.cta-button {
+  display: inline-block;
+  background: linear-gradient(to right, var(--halo-green), var(--halo-blue));
+  color: var(--halo-white);
+  padding: 15px 40px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+  text-transform: uppercase;
+  box-shadow: 0 0 15px rgba(26, 60, 26, 0.5);
+  position: relative;
+  z-index: 2;
+}
+
+.cta-button:hover {
+  transform: translate(-5px);
+  box-shadow: 0 5px 20px rgba(26, 60, 26, 0.8);
+  text-shadow: 0 0 10px var(--energy-glow);
+}
+
+/* Seções do conteúdo */
+.section {
+  padding: 80px 0;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  color: var(--halo-gold);
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  position: relative;
+  padding-bottom: 15px;
+}
+
+section-title::after {
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 3px;
+  background: linear-gradient(to right, var(--halo-green), var(--halo-gold));
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Cards de conteúdo */
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.card {
+  background-color: rgba(34, 34, 34, 0.8);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  border: 1px solid var(--halo-gray);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.card:hover {
+  transform: translate(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+  border-color: var(--halo-blue-light);
+}
+
+.card-header {
+  padding: 20px;
+  background-color: rgba(26, 60, 26, 0.5);
+  border-bottom: 1px solid var(--halo-green);
+}
+
+.card-title {
+  font-size: 1.5rem;
+  color: var(--halo-white);
+  margin-bottom: 10px;
+}
+
+.card-icon {
+  color: var(--halo-gold);
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+/* Personagens */
+.characters-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.character-card {
+  width: 250px;
+  background-color: rbga(34, 34, 34, 0.8);
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: center;
+  border: 1px solid var(--halo-gray);
+  transition: all 0.3s ease;
+}
+
+.character-card:hover {
+  transform: scale(1.05);
+  border-color: var(--halo-green);
+  box-shadow: 0 0 20px rgba(26, 60, 26, 0.5);
+}
+
+.character-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 2px solid var(--halo-green);
+}
+
+/* Footer */
+footer {
+  background-color: rgba(0, 0, 0, 0.9);
+  padding: 50px 0 20px;
+  border-top: 2px solid var(--halo-green);
+  margin-top: 50px;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-section h3 {
+  color: var(--halo-gold);
+  margin-bottom: 20px;
+  font-size: 1.3rem;
+}
+
+.footer-links {
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: var(--halo-gray-light);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: var(--halo-gold);
+}
+
+.copyright {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid var(--halo-gray);
+  font-size: 0.9rem;
+}
+
+/* Efeitos de UI específicos do Halo */
+.ui.element {
+  position: relative;
+  padding-left: 20px;
+}
+
+.ui-element::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: var(--halo-blue-light);
+}
+
+.glow-effect::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  box-shadow: inset 0 0 2px rgba(0, 255, 255, 0.1);
+  pointer-events: none;
+  border-radius: inherit;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .cards-container {
+    grid-template-columns: 1fr;
+  }
 }

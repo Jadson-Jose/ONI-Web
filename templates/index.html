@@ -1,16 +1,232 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ONI-Web</title>
-
-  <!-- Arquivo CSS -->
-   <link rel="stylesheet" href="/static/css/style.css">
-
-</head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halo Universe | Portal Oficial</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/static/css/style.css">
+    </head>
 <body>
-  <h1>Bem-vindo ao  ONI-Web!</h1>
-  <p>Agora estamos servinsdo arquivos HTML reais</p>
+    <!-- Header/Navegação -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-ring-planet"></i>
+                </div>
+                <div class="logo-text">HALO UNIVERSE</div>
+            </div>
+            
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">Início</a></li>
+                    <li><a href="#about" class="nav-link">Sobre</a></li>
+                    <li><a href="#characters" class="nav-link">Personagens</a></li>
+                    <li><a href="#games" class="nav-link">Jogos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1 class="hero-title">Explore o Universo de Halo</h1>
+            <p class="hero-subtitle">Uma jornada épica através dos anéis de Halo, da guerra contra o Covenant e da luta pela sobrevivência da humanidade. Descubra o legado do Master Chief e o futuro da franquia.</p>
+            <a href="#about" class="cta-button glow-effect">Iniciar Missão</a>
+        </div>
+    </section>
+
+    <!-- Sobre Halo -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title">O Universo de Halo</h2>
+            <p style="text-align: center; max-width: 900px; margin: 0 auto 30px; font-size: 1.2rem;">
+                Halo é uma franquia de mídia de ficção científica criada pela Bungie e atualmente gerida pela 343 Industries. 
+                A série centra-se em uma guerra interestelar entre a humanidade e uma aliança teocrática de alienígenas conhecida como Covenant.
+            </p>
+            
+            <div class="cards-container">
+                <div class="card glow-effect">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <h3 class="card-title">Jogos Principais</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>Desde "Halo: Combat Evolved" até "Halo Infinite", a série revolucionou os jogos de tiro em primeira pessoa com sua narrativa épica e multiplayer inovador.</p>
+                        <div class="ui-element" style="margin-top: 15px;">
+                            <p>Campanha co-op e competitiva</p>
+                            <p>Multiplayer com modo Arena e Big Team Battle</p>
+                            <p>Modo Forge para criação de mapas</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card glow-effect">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <h3 class="card-title">Expansão da Lore</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>O universo de Halo se expande através de romances, quadrinhos, séries de TV e outros meios, aprofundando a história e os personagens.</p>
+                        <div class="ui-element" style="margin-top: 15px;">
+                            <p>Mais de 30 livros expandindo o universo</p>
+                            <p>Série de TV "Halo" no Paramount+</p>
+                            <p>Quadrinhos e animações</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card glow-effect">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3 class="card-title">Comunidade Global</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>Por mais de duas décadas, fãs ao redor do mundo se reúnem para celebrar a franquia, criando uma das comunidades mais dedicadas dos jogos.</p>
+                        <div class="ui-element" style="margin-top: 15px;">
+                            <p>Eventos como a Halo Championship Series</p>
+                            <p>Comunidades de fãs e criadores de conteúdo</p>
+                            <p>Cosplay e arte da comunidade</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personagens -->
+    <section class="section" id="characters" style="background-color: rgba(0, 0, 0, 0.5);">
+        <div class="container">
+            <h2 class="section-title">Personagens Icônicos</h2>
+            
+            <div class="characters-container">
+                <div class="character-card">
+                    <div class="character-img" style="background: linear-gradient(to bottom, #1a3c1a, #2d5a2d);"></div>
+                    <h3 class="character-name">Master Chief</h3>
+                    <p class="character-role">Spartan-117</p>
+                </div>
+                
+                <div class="character-card">
+                    <div class="character-img" style="background: linear-gradient(to bottom, #0a3c5c, #1a5a8a);"></div>
+                    <h3 class="character-name">Cortana</h3>
+                    <p class="character-role">IA Smart</p>
+                </div>
+                
+                <div class="character-card">
+                    <div class="character-img" style="background: linear-gradient(to bottom, #8b1a1a, #b22222);"></div>
+                    <h3 class="character-name">Arbiter</h3>
+                    <p class="character-role">Comandante Sangheili</p>
+                </div>
+                
+                <div class="character-card">
+                    <div class="character-img" style="background: linear-gradient(to bottom, #c8aa6e, #e6d5a8);"></div>
+                    <h3 class="character-name">Forerunners</h3>
+                    <p class="character-role">Civilização Antiga</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Halo Universe</h3>
+                    <p>O portal definitivo para fãs da franquia Halo. Notícias, lore, personagens e tudo sobre o universo criado pela Bungie e 343 Industries.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Links Rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#about">Sobre Halo</a></li>
+                        <li><a href="#characters">Personagens</a></li>
+                        <li><a href="#palette">Paleta de Cores</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Conecte-se</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fab fa-twitter"></i> Twitter</a></li>
+                        <li><a href="#"><i class="fab fa-discord"></i> Discord</a></li>
+                        <li><a href="#"><i class="fab fa-youtube"></i> YouTube</a></li>
+                        <li><a href="#"><i class="fab fa-reddit"></i> Reddit</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>Halo Universe é um site de fãs não oficial. Halo e todos os personagens relacionados são propriedade da Microsoft Corporation.</p>
+                <p>© 2025 Halo Universe Portal. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navegação suave
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Atualizar link ativo
+                    document.querySelectorAll('.nav-link').forEach(link => {
+                        link.classList.remove('active');
+                    });
+                    this.classList.add('active');
+                }
+            });
+        });
+        
+        // Efeito de brilho interativo nos cards
+        document.querySelectorAll('.card, .character-card').forEach(card => {
+            card.addEventListener('mousemove', function(e) {
+                const rect = this.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                this.style.setProperty('--mouse-x', `${x}px`);
+                this.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+        
+        // Efeito de digitação no título principal
+        const heroTitle = document.querySelector('.hero-title');
+        const originalText = heroTitle.textContent;
+        heroTitle.textContent = '';
+        
+        let i = 0;
+        const typeWriter = () => {
+            if (i < originalText.length) {
+                heroTitle.textContent += originalText.charAt(i);
+                i++;
+                setTimeout(typeWriter, 50);
+            }
+        };
+        
+        // Iniciar efeito de digitação quando a página carregar
+        window.addEventListener('load', () => {
+            setTimeout(typeWriter, 500);
+        });
+    </script>
 </body>
 </html>
