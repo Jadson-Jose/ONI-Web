@@ -39,6 +39,15 @@ def load_static(path):
         return file.read(), mime_type or "application/octet-stream"
 
 
+# Route System
+ROUTES = {
+    "/": "index.html",
+    "/about": "about.html",
+    "lore": "lore.html",
+    "/projects": "projects.html",
+}
+
+
 while True:
     client, address = server.accept()
     request = client.recv(2048).decode()
@@ -66,24 +75,10 @@ while True:
         continue
 
     # Serve HTML pages
-    if route == "/":
-        response = load_html("index.html")
-    elif route == "/about":
-        response = load_html("about.html")
-    elif route == "/lore":
-        response = load_html("lore.html")
-    elif route == "/projects":
-        response = load_html("projects.html")
+    if route in ROUTES:
+        response = load_html(ROUTES[route])
     else:
-        response = (
-            load_html("404.html")
-            if os.path.exists("templates/404.html")
-            else (
-                "HTTP/1.1 404 Not Found\n"
-                "Content-Type: text/html\n\n"
-                "<h1>404 - Page not found</h1>"
-            )
-        )
+        response = load_html("404.html")
 
     client.sendall(response.encode())
     client.close()
