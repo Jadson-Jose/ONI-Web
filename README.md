@@ -86,6 +86,8 @@ O sistema possui:
 
 **Futuro:** sistema de busca, páginas dinâmicas, painel administrativo e recursos da lore completa de Halo.
 
+## 🧩 Arquitetura do Sistema
+
 ```
 oni_web/
 │
