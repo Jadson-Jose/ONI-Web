@@ -148,15 +148,11 @@ DATABASE_URL = "postgresql://oni_user:285903@localhost:5432/oni_web"
 🧱 Modelos Criados
 Entidades principais:
 
-Faction
-
-Species
-
-Character
-
-Planet
-
-Event
+- **Faction**
+- **Species**
+- **Character**
+- **Planet**
+- **Event**
 
 ---
 
@@ -177,3 +173,60 @@ Trecho principal:
 if route.startswith("/static/"):
 real_path = route.lstrip("/")
 content, mime_type = load_static(real_path)
+
+---
+
+## 🎨 Sistema de Arquivos Estáticos
+
+- **CSS inicial**
+- **Sistema MIME**
+- **Suporte para imagens, JS, ícones**
+
+---
+
+🧩 Primeiras Rotas HTML
+
+- **/ — Home**
+- **/about — Sobre a ONI**
+- **/lore — Lore Halo**
+- **/projects — Projetos da ONI**
+
+---
+
+## 🧭 Roadmap
+
+### 1. Banco e Models
+
+**Criar DB**
+
+**Criar usuário**
+
+**Criar Models**
+
+**Criar relações**
+
+### 2. Popular dados iniciais
+
+API com FastAPI
+
+Endpoints CRUD
+
+Documentação automática
+
+Sistema de busca
+
+HTML Dinâmico
+
+Consumir API no frontend
+
+Páginas dinâmicas
+
+Painel Administrativo
+
+CRUD para lore
+
+Gerenciar conteúdo
+
+Docker
+
+Dockerizar API + DB + Web server
