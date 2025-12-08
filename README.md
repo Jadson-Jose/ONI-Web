@@ -34,6 +34,8 @@ O sistema possui:
 
 ## **Futuro** sistema de busca, páginas dinâmicas, painel administrativo e recursos da lore de Halo.
 
+---
+
 ## 🧩 Arquitetura do Sistema
 
 ```
@@ -72,6 +74,8 @@ O sistema possui:
 | Testes         | Pytest (futuro)   |
 | Documentação   | Markdown (README) |
 
+---
+
 ## 🛰️ Visão Geral do Projeto
 
 O **ONI Web** é uma plataforma completa baseada no universo de _Halo_, parte do projeto maior da **ONI (Office of Naval Intelligence)**.
@@ -85,6 +89,8 @@ O sistema possui:
 - Banco de dados PostgreSQL
 
 **Futuro:** sistema de busca, páginas dinâmicas, painel administrativo e recursos da lore completa de Halo.
+
+---
 
 ## 🧩 Arquitetura de Diretórios
 
