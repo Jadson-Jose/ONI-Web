@@ -36,23 +36,24 @@ O sistema possui:
 
 ## 🧩 Arquitetura do Sistema
 
+```
 ┌────────────────────────┐
-│ FRONTEND │
-│ HTML / CSS / JS │
+│        FRONTEND        │
+│     HTML / CSS / JS    │
 └──────────┬─────────────┘
-│ (GET)
+           │ (GET)
 ┌──────────▼─────────────┐
-│ Custom Python Server │
-│ (Socket HTTP Server) │
+│  Custom Python Server  │
+│   (Socket HTTP Server) │
 └──────────┬─────────────┘
-│ /static/\_/_
-| /templates/_
+           │ /static/*
+           │ /templates/*
 ┌──────────▼─────────────┐
-│ FastAPI (API) │
-│ JSON Endpoints │
+│       FastAPI (API)    │
+│     JSON Endpoints     │
 └──────────┬─────────────┘
-│ SQLAlchemy
+           │ SQLAlchemy
 ┌──────────▼─────────────┐
-│PostgreSQL DB │
+│     PostgreSQL DB      │
 └────────────────────────┘
-b
+```
