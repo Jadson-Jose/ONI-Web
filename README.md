@@ -86,7 +86,7 @@ O sistema possui:
 
 **Futuro:** sistema de busca, páginas dinâmicas, painel administrativo e recursos da lore completa de Halo.
 
-## 🧩 Arquitetura do Sistema
+## 🧩 Arquitetura de Diretórios
 
 ```
 oni_web/
@@ -110,4 +110,25 @@ oni_web/
 │ ├── js/ │ └── images/
 │ ├── server.py # Servidor Web customizado
 └── README.md # Documentação
+```
+
+---
+
+## ⚙️ Backend (API ONI)
+
+Estrutura modular:
+
+- **Models**
+- **Schemas**
+- **Routers**
+- **Database**
+
+---
+
+## 🗄️ Banco de Dados
+
+```sql
+CREATE USER oni_user WITH PASSWORD '285903';
+CREATE DATABASE oni_web OWNER oni_user;
+GRANT ALL PRIVILEGES ON DATABASE oni_web TO oni_user;
 ```
