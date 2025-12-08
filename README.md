@@ -138,3 +138,42 @@ CREATE USER oni_user WITH PASSWORD '285903';
 CREATE DATABASE oni_web OWNER oni_user;
 GRANT ALL PRIVILEGES ON DATABASE oni_web TO oni_user;
 ```
+
+---
+
+DATABASE_URL = "postgresql://oni_user:285903@localhost:5432/oni_web"
+
+---
+
+🧱 Modelos Criados
+Entidades principais:
+
+Faction
+
+Species
+
+Character
+
+Planet
+
+Event
+
+---
+
+class Faction(Base):
+**tablename** = "factions"
+
+    id = Column(Integer, primary_key=True, index=True)
+    name = Column(String, unique=True, nullable=False)
+    description = Column(Text, nullable=True)
+    created_at = Column(DateTime, default=datetime.utcnow)
+
+---
+
+## 🌐 Servidor Web Customizado (Sockets)
+
+Trecho principal:
+
+if route.startswith("/static/"):
+real_path = route.lstrip("/")
+content, mime_type = load_static(real_path)
