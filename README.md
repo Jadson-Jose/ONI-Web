@@ -221,15 +221,15 @@ content, mime_type = load_static(real_path)
 
 ## 🚀 Como Rodar o Projeto
 
-# 1. Ativar virtualenv
+## 1. Ativar virtualenv
 
 cd oni_api
 source venv/bin/activate
 
-# 2. Rodar API
+## 2. Rodar API
 
 uvicorn app.main:app --reload
 
-# 3. Rodar servidor web
+## 3. Rodar servidor web
 
 python3 server.py
