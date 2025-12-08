@@ -86,6 +86,7 @@ O sistema possui:
 
 **Futuro:** sistema de busca, páginas dinâmicas, painel administrativo e recursos da lore completa de Halo.
 
+```
 oni_web/
 │
 ├── oni_api/ # Backend (FastAPI)
@@ -107,7 +108,4 @@ oni_web/
 │ ├── js/ │ └── images/
 │ ├── server.py # Servidor Web customizado
 └── README.md # Documentação
-
-```
-
 ```
