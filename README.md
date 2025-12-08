@@ -184,7 +184,7 @@ content, mime_type = load_static(real_path)
 
 ---
 
-🧩 Primeiras Rotas HTML
+## 🧩 Primeiras Rotas HTML
 
 - **/ — Home**
 - **/about — Sobre a ONI**
@@ -197,36 +197,22 @@ content, mime_type = load_static(real_path)
 
 ### 1. Banco e Models
 
-**Criar DB**
-
-**Criar usuário**
-
-**Criar Models**
-
-**Criar relações**
+- **Criar DB**
+- **Criar usuário**
+- **Criar Models**
+- **Criar relações**
 
 ### 2. Popular dados iniciais
 
-API com FastAPI
-
-Endpoints CRUD
-
-Documentação automática
-
-Sistema de busca
-
-HTML Dinâmico
-
-Consumir API no frontend
-
-Páginas dinâmicas
-
-Painel Administrativo
-
-CRUD para lore
-
-Gerenciar conteúdo
-
-Docker
-
-Dockerizar API + DB + Web server
+- **API com FastAPI**
+- **Endpoints CRUD**
+- **Documentação automática**
+- **Sistema de busca**
+- **HTML Dinâmico**
+- **Consumir API no frontend**
+- **Páginas dinâmicas**
+- **Painel Administrativo**
+- **CRUD para lore**
+- **Gerenciar conteúdo**
+- **Docker**
+- **Dockerizar API + DB + Web server**
